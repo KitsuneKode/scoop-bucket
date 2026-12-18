@@ -1,0 +1,26 @@
+{
+  "version": "0.5.4",
+  "description": "Safe, fast artifact cleanup CLI for any project tree",
+  "homepage": "https://sweep.kitsunekode.in",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/KitsuneKode/sweep/releases/download/v0.5.4/sweep-win-x64.exe#/sweep.exe",
+      "hash": "c5ba74a547ef907278ede9b561db129d4e824bf7bd3a71ed3441cb72f0ca1b8f"
+    }
+  },
+  "bin": "sweep.exe",
+  "checkver": {
+    "github": "https://github.com/KitsuneKode/sweep"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/KitsuneKode/sweep/releases/download/v$version/sweep-win-x64.exe#/sweep.exe",
+        "hash": {
+          "url": "https://github.com/KitsuneKode/sweep/releases/download/v$version/sweep-win-x64.exe.sha256"
+        }
+      }
+    }
+  }
+}
